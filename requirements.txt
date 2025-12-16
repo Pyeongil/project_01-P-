@@ -1,0 +1,82 @@
+altair==5.5.0
+asttokens @ file:///C:/b/abs_9662ywy9fp/croot/asttokens_1743630464377/work
+attrs==25.4.0
+beautifulsoup4==4.14.3
+blinker==1.9.0
+bs4==0.0.2
+cachetools==6.2.2
+certifi==2025.11.12
+charset-normalizer==3.4.4
+click==8.3.1
+colorama @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/colorama_1729036581634/work
+comm @ file:///C:/miniconda3/conda-bld/comm_1763119281973/work
+contourpy==1.3.3
+cycler==0.12.1
+debugpy @ file:///C:/miniconda3/conda-bld/debugpy_1762421658007/work
+decorator @ file:///C:/miniconda3/conda-bld/decorator_1757341249916/work
+executing @ file:///C:/miniconda3/conda-bld/executing_1757061255268/work
+finance-datareader==0.9.96
+fonttools==4.61.0
+gitdb==4.0.12
+GitPython==3.1.45
+idna==3.11
+ipykernel @ file:///C:/miniconda3/conda-bld/ipykernel_1762946092426/work
+ipython @ file:///C:/miniconda3/conda-bld/ipython_1762789322374/work
+ipython_pygments_lexers @ file:///C:/b/abs_b66hj1lo19/croot/ipython_pygments_lexers_1744753262043/work
+jedi @ file:///C:/b/abs_3a2kbnlclc/croot/jedi_1733987412687/work
+Jinja2==3.1.6
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+jupyter_client @ file:///C:/miniconda3/conda-bld/jupyter_client_1762943100578/work
+jupyter_core @ file:///C:/miniconda3/conda-bld/jupyter_core_1764588349507/work
+kiwisolver==1.4.9
+lottie==0.7.2
+lxml==6.0.2
+MarkupSafe==3.0.3
+matplotlib==3.10.7
+matplotlib-inline @ file:///C:/miniconda3/conda-bld/matplotlib-inline_1762779276169/work
+mplfinance==0.12.10b0
+narwhals==2.13.0
+nest_asyncio @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/nest-asyncio_1729042999160/work
+numpy==2.3.5
+packaging @ file:///C:/miniconda3/conda-bld/packaging_1761049099114/work
+pandas==2.3.3
+parso @ file:///C:/miniconda3/conda-bld/parso_1762781952168/work
+pillow==12.0.0
+platformdirs @ file:///C:/miniconda3/conda-bld/platformdirs_1762356623609/work
+plotly==6.5.0
+prompt_toolkit @ file:///C:/miniconda3/conda-bld/prompt-toolkit_1761745018781/work
+protobuf==6.33.2
+psutil @ file:///C:/miniconda3/conda-bld/psutil_1761896538278/work
+pure_eval @ file:///C:/miniconda3/conda-bld/pure_eval_1757067099531/work
+pyarrow==21.0.0
+pydeck==0.9.1
+Pygments @ file:///C:/miniconda3/conda-bld/pygments_1762431428918/work
+pyparsing==3.2.5
+python-dateutil @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/python-dateutil_1729038406576/work
+pytz==2025.2
+pywin32 @ file:///C:/b/abs_6c9w_vp9zi/croot/pywin32_1754670534373/work
+pyzmq @ file:///C:/miniconda3/conda-bld/pyzmq_1762375609051/work
+referencing==0.37.0
+requests==2.32.5
+requests-file==3.0.1
+rpds-py==0.30.0
+seaborn==0.13.2
+setuptools==80.9.0
+six @ file:///C:/b/abs_149wuyuo1o/croot/six_1744271521515/work
+smmap==5.0.2
+soupsieve==2.8
+stack_data @ file:///C:/miniconda3/conda-bld/stack_data_1757067051197/work
+streamlit==1.51.0
+streamlit-lottie==0.0.5
+tenacity==9.1.2
+toml==0.10.2
+tornado @ file:///C:/b/abs_7dzpc171lf/croot/tornado_1748956950306/work
+tqdm==4.67.1
+traitlets @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/traitlets_1729038154689/work
+typing_extensions==4.15.0
+tzdata==2025.2
+urllib3==2.6.1
+watchdog==6.0.0
+wcwidth @ file:///C:/b/abs_0c8p4c33bp/croot/wcwidth_1750352902378/work
+wheel==0.45.1
